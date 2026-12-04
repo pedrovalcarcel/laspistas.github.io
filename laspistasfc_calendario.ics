@@ -22,4 +22,104 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:partido-138@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 1 · FC Jaula de Oro - Las Pistas FC
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Madrid:20261212T00undefined00
+DTEND;TZID=Europe/Madrid:20261212T00NaN00
+LOCATION:C5
+DESCRIPTION:Jornada 1\n\n🏠 Local: FC Jaula de Oro\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=138\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-142@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 2 · Las Pistas FC - FC Brezo City
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Madrid:20261219T00undefined00
+DTEND;TZID=Europe/Madrid:20261219T00NaN00
+LOCATION:C5
+DESCRIPTION:Jornada 2\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: FC Brezo City\n📍 Campo: C5\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=142\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-148@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 3 · Las Pistas FC - Tinto y Aparte
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T00undefined00
+DTEND;TZID=Europe/Madrid:20270109T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 3\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Tinto y Aparte\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=148\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-159@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 5 · Altoke FC - Las Pistas FC
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T00undefined00
+DTEND;TZID=Europe/Madrid:20270123T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 5\n\n🏠 Local: Altoke FC\n🚌 Visitante: Las Pistas FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=159\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-165@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 6 · Seven de Eleven - Las Pistas FC
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T00undefined00
+DTEND;TZID=Europe/Madrid:20270130T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 6\n\n🏠 Local: Seven de Eleven\n🚌 Visitante: Las Pistas FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=165\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-171@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 7 · Las Pistas FC - Reales FC
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Madrid:20270206T00undefined00
+DTEND;TZID=Europe/Madrid:20270206T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 7\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Reales FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=171\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-176@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 8 · La Unión F7 - Las Pistas FC
+DTSTAMP:20270213T000000Z
+DTSTART;TZID=Europe/Madrid:20270213T00undefined00
+DTEND;TZID=Europe/Madrid:20270213T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 8\n\n🏠 Local: La Unión F7\n🚌 Visitante: Las Pistas FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=176\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-180@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 9 · Te Camelo CF - Las Pistas FC
+DTSTAMP:20270220T000000Z
+DTSTART;TZID=Europe/Madrid:20270220T00undefined00
+DTEND;TZID=Europe/Madrid:20270220T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 9\n\n🏠 Local: Te Camelo CF\n🚌 Visitante: Las Pistas FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=180\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-185@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 10 · Las Pistas FC - Cofradia Brezera FC
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Madrid:20270227T00undefined00
+DTEND;TZID=Europe/Madrid:20270227T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 10\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Cofradia Brezera FC\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=185\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:partido-189@pedrovalcarcel.github.io
+SUMMARY:⚽ Jornada 11 · Las Pistas FC - Inafuma y Beben
+DTSTAMP:20270306T000000Z
+DTSTART;TZID=Europe/Madrid:20270306T00undefined00
+DTEND;TZID=Europe/Madrid:20270306T00NaN00
+LOCATION:
+DESCRIPTION:Jornada 11\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Inafuma y Beben\n📍 Campo: Por confirmar\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=189\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
