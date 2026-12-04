@@ -127,6 +127,13 @@ const partido = partidos.find(p => {
 
     if(partido){
         celda.classList.add("dia-partido");
+        const tieneJornada = String(partido.jornada || "").trim() !== "";
+        const tieneFechaYSinHora =
+            String(partido.fecha || "").trim() !== "" &&
+            String(partido.hora || "").trim() === "";
+        if (tieneJornada && tieneFechaYSinHora) {
+            celda.classList.add("sin-hora");
+        }
         if(partido.goles_local !== "" && partido.goles_visitante !== ""){
             const gl = Number(partido.goles_local);
             const gv = Number(partido.goles_visitante);
@@ -162,7 +169,11 @@ const partido = partidos.find(p => {
         }
         else {
             const esPartidoLiga = /^\d+$/.test(String(partido.jornada || "").trim());
-            const posiciones = esPartidoLiga
+            const puedeCalcularPosiciones =
+                esPartidoLiga &&
+                typeof calcularClasificacion === "function" &&
+                typeof ordenarTabla === "function";
+            const posiciones = puedeCalcularPosiciones
                 ? calcularPosicion(partido, partidos)
                 : null;
             const nombresEquipos = posiciones &&

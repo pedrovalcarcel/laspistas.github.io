@@ -1503,6 +1503,10 @@ COLORES
     background:#143FAF;
 }
 
+.dia-partido.sin-hora{
+    background:#8B5CF6;
+}
+
 /*====================================
 RESPONSIVE
 ====================================*/
