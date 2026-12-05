@@ -26,20 +26,20 @@ BEGIN:VEVENT
 UID:partido-138@pedrovalcarcel.github.io
 SUMMARY:⚽ Jornada 1 · FC Jaula de Oro - Las Pistas FC
 DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Madrid:20261212T00undefined00
-DTEND;TZID=Europe/Madrid:20261212T00NaN00
+DTSTART;TZID=Europe/Madrid:20261212T160000
+DTEND;TZID=Europe/Madrid:20261212T170000
 LOCATION:C5
-DESCRIPTION:Jornada 1\n\n🏠 Local: FC Jaula de Oro\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=138\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+DESCRIPTION:Jornada 1\n\n🏠 Local: FC Jaula de Oro\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: 16:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=138\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:partido-142@pedrovalcarcel.github.io
 SUMMARY:⚽ Jornada 2 · Las Pistas FC - FC Brezo City
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Madrid:20261219T00undefined00
-DTEND;TZID=Europe/Madrid:20261219T00NaN00
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Madrid:20261220T130000
+DTEND;TZID=Europe/Madrid:20261220T140000
 LOCATION:C5
-DESCRIPTION:Jornada 2\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: FC Brezo City\n📍 Campo: C5\n🕒 Hora: \n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=142\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+DESCRIPTION:Jornada 2\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: FC Brezo City\n📍 Campo: C5\n🕒 Hora: 13:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=142\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
