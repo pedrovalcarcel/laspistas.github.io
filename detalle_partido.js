@@ -301,6 +301,8 @@ function renderizarActa(
             listaJugadores
         );
 
+    const htmlMvp = generarBloqueMVP(partido, listaJugadores);
+
 
     // ============================================
     // CABECERA DEL PARTIDO
@@ -395,7 +397,6 @@ function renderizarActa(
 
     `;
 
-
     // ============================================
     // RENDERIZAR TODO
     // ============================================
@@ -444,7 +445,6 @@ function renderizarActa(
                 ================================== -->
 
                 <div class="columna columna-centro">
-
                     ${htmlConvocados}
 
                     ${htmlEventos}
@@ -481,6 +481,8 @@ function renderizarActa(
 
                     </section>
 
+                    ${htmlMvp}
+
                 </div>
 
 
@@ -489,6 +491,19 @@ function renderizarActa(
         </div>
 
     `;
+
+    const fotoMvp = contenedor.querySelector(".mvp-foto");
+    if (fotoMvp) {
+        fotoMvp.addEventListener("error", () => {
+            const alternativa = fotoMvp.dataset.fallback;
+            if (alternativa && fotoMvp.dataset.fallbackIntentado !== "true") {
+                fotoMvp.dataset.fallbackIntentado = "true";
+                fotoMvp.src = alternativa;
+            } else {
+                fotoMvp.hidden = true;
+            }
+        });
+    }
 
 
     // ============================================
@@ -556,6 +571,62 @@ function mostrarErrorActa(mensaje) {
         </div>
     `;
 
+}
+
+function normalizarValorMvp(valor) {
+    return String(valor || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLocaleLowerCase("es")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+}
+
+function generarBloqueMVP(partido, jugadores) {
+    const valorMvp = String(
+        partido.mvp ?? partido.jugador_mvp ?? partido.dorsal_mvp ?? ""
+    ).trim();
+    if (!valorMvp) return "";
+
+    const mvpNormalizado = normalizarValorMvp(valorMvp);
+    const jugador = jugadores.find(jugador => {
+        const valores = [
+            jugador.dorsal,
+            jugador.alias,
+            jugador.nombre,
+            jugador.apellidos,
+            `${jugador.nombre || ""} ${jugador.apellidos || ""}`,
+            `${jugador.alias || ""} ${jugador.nombre || ""} ${jugador.apellidos || ""}`
+        ];
+        return valores.some(valor => normalizarValorMvp(valor) === mvpNormalizado);
+    });
+
+    const nombreMvp = jugador
+        ? `${jugador.nombre || ""} ${jugador.apellidos || ""}`.trim()
+        : valorMvp;
+    const aliasMvp = jugador?.alias || nombreMvp;
+    const foto = jugador
+        ? `img/jugadores/${encodeURIComponent(jugador.dorsal)}.PNG`
+        : "";
+    const fotoAlternativa = jugador?.foto
+        ? `img/jugadores/${encodeURIComponent(jugador.foto)}`
+        : "";
+    const contenidoJugador = jugador
+        ? `
+            <a class="mvp-jugador" href="jugador.html?dorsal=${encodeURIComponent(jugador.dorsal)}">
+                <img class="mvp-foto" src="${foto}" data-fallback="${fotoAlternativa}" alt="Foto de ${aliasMvp}">
+                <span class="mvp-alias">${aliasMvp}</span>
+                <span class="mvp-nombre">${nombreMvp}</span>
+            </a>
+        `
+        : `<p class="mvp-no-encontrado">${valorMvp}</p>`;
+
+    return `
+        <section class="acta-seccion mvp-acta">
+            <div class="titulo-seccion-acta"><h2>⭐ MVP del partido</h2></div>
+            ${contenidoJugador}
+        </section>
+    `;
 }
 
 
