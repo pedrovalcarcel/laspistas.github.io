@@ -1507,6 +1507,141 @@ COLORES
     background:#8B5CF6;
 }
 
+.aviso-partido-overlay{
+    position:fixed;
+    inset:0;
+    z-index:1000000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(3,12,42,.78);
+    backdrop-filter:blur(7px);
+    animation:aviso-partido-aparecer .25s ease-out;
+}
+
+.aviso-partido-modal{
+    position:relative;
+    width:min(760px,100%);
+    max-height:90vh;
+    overflow-y:auto;
+    padding:clamp(28px,6vw,58px);
+    border:2px solid rgba(255,255,255,.82);
+    border-radius:28px;
+    background:linear-gradient(145deg,#fff 0%,#f0f4ff 100%);
+    color:#111827;
+    text-align:center;
+    box-shadow:0 28px 90px rgba(0,0,0,.4);
+}
+
+.aviso-partido-cerrar{
+    position:absolute;
+    top:14px;
+    right:16px;
+    display:grid;
+    place-items:center;
+    width:42px;
+    height:42px;
+    padding:0;
+    border:2px solid transparent;
+    border-radius:50%;
+    background:#e5eaf5;
+    color:#143FAF;
+    font-family:Arial,sans-serif;
+    font-size:30px;
+    line-height:1;
+    cursor:pointer;
+    appearance:none;
+}
+
+.aviso-partido-cerrar:focus{outline:3px solid var(--amarillo);outline-offset:2px}
+
+.aviso-partido-modal h2{
+    margin:0 36px 26px;
+    color:#143FAF;
+    font-size:clamp(2rem,6vw,3.35rem);
+    line-height:1.08;
+}
+
+.aviso-partido-lista{display:grid;gap:18px}
+
+.aviso-partido-detalle{
+    padding:24px;
+    border:1px solid #dce5fa;
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 8px 24px rgba(20,63,175,.1);
+}
+
+.aviso-partido-competicion{
+    margin:0 0 10px;
+    color:#64748b;
+    font-weight:700;
+}
+
+.aviso-partido-enfrentamiento{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;
+    justify-items:center;
+    gap:clamp(8px,2vw,20px);
+    margin:0 0 18px;
+    color:#0c1e5b;
+    font-size:clamp(1rem,3vw,1.55rem);
+    font-weight:800;
+}
+
+.aviso-partido-equipo{display:flex;align-items:center;justify-content:center;gap:10px;min-width:0}
+.aviso-partido-equipo img{width:clamp(44px,9vw,76px);height:clamp(44px,9vw,76px);flex:none;object-fit:contain}
+.aviso-partido-equipo span{overflow-wrap:anywhere}
+.aviso-partido-vs{color:#718096;font-size:.78rem;font-weight:800;letter-spacing:.08em}
+
+.aviso-partido-datos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px 24px;
+    margin-bottom:22px;
+    color:#374151;
+    font-weight:600;
+}
+
+.aviso-partido-boton{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:50px;
+    padding:12px 24px;
+    border-radius:999px;
+    background:#1842B7;
+    color:#fff;
+    font-weight:800;
+    transition:background .2s,transform .2s;
+}
+
+.aviso-partido-boton:hover{background:#0c1e5b;transform:translateY(-2px)}
+.aviso-partido-abierto{overflow:hidden}
+
+@keyframes aviso-partido-aparecer{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+@media(max-width:600px){
+    .aviso-partido-overlay{padding:12px}
+    .aviso-partido-modal{padding:44px 16px 20px;border-radius:22px}
+    .aviso-partido-detalle{padding:20px 14px}
+    .aviso-partido-enfrentamiento{gap:6px;font-size:.95rem}
+    .aviso-partido-equipo{flex-direction:column;gap:5px}
+    .aviso-partido-datos{flex-direction:column;gap:8px}
+    .aviso-partido-boton{width:100%}
+}
+
+.dia.hoy{
+    border:3px solid var(--amarillo);
+    font-weight:700;
+}
+
 /*====================================
 RESPONSIVE
 ====================================*/
