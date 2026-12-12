@@ -29,7 +29,7 @@ DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T160000
 DTEND;TZID=Europe/Madrid:20261212T170000
 LOCATION:C5
-DESCRIPTION:Jornada 1\n\n🏠 Local: FC Jaula de Oro\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: 16:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=138\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+DESCRIPTION:Jornada 1\n\n🏠 Local: FC Jaula de Oro\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: 16:00\n👨‍⚖️ Árbitro: 101\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=138\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
