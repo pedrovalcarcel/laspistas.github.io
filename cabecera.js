@@ -125,7 +125,7 @@
 
             const boton = document.createElement("a");
             boton.className = "aviso-partido-boton";
-            boton.textContent = "Ir a ver los detalles";
+            boton.textContent = "Ver los detalles";
             const parametros = new URLSearchParams({ id: String(partido.id || "") });
             parametros.set("temporada", temporada);
             boton.href = `partido.html?${parametros.toString()}`;
