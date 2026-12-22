@@ -9,9 +9,20 @@
         "alineacion.html": "jugadores.html",
         "estadisticas.html": "estadisticas.html",
         "equipo.html": "estadisticas.html",
-        "historico.html": "historico.html"
+        "historico.html": "historico.html",
+        "liga.html": "liga.html"
     };
     const destinoActivo = secciones[pagina] || pagina;
+
+    document.querySelectorAll(".cabecera-centro nav").forEach(nav => {
+        if (!nav.querySelector('a[href="liga.html"]')) {
+            const enlaceLiga = document.createElement("a");
+            enlaceLiga.href = "liga.html";
+            enlaceLiga.textContent = "Liga";
+            const enlacePlantilla = nav.querySelector('a[href="jugadores.html"]');
+            nav.insertBefore(enlaceLiga, enlacePlantilla || null);
+        }
+    });
 
     document.querySelectorAll(".cabecera-centro nav a").forEach(enlace => {
         const destino = new URL(enlace.href, location.href).pathname.split("/").pop().toLocaleLowerCase("es");
@@ -99,7 +110,15 @@
                 escudo.src = `img/equipos/${archivoEscudo}.png`;
                 escudo.alt = "";
                 escudo.setAttribute("aria-hidden", "true");
-                escudo.addEventListener("error", () => escudo.remove(), { once: true });
+                escudo.dataset.fallback = `img/equipos/${archivoEscudo}.jpg`;
+                escudo.addEventListener("error", function () {
+                    if (this.dataset.fallback) {
+                        this.src = this.dataset.fallback;
+                        this.dataset.fallback = "";
+                    } else {
+                        this.remove();
+                    }
+                });
                 const texto = document.createElement("span");
                 texto.textContent = nombreLimpio;
                 equipo.append(escudo, texto);

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga - Las Pistas FC</title>
+    <link rel="stylesheet" href="styles.css?v=20261212-7">
+</head>
+<body class="pagina-liga">
+    <header class="cabecera">
+        <a href="index.html">
+            <img src="escudo_laspistas.png" alt="Escudo de Las Pistas FC" class="escudo">
+        </a>
+        <div class="cabecera-centro">
+            <h1>Liga de LAS PISTAS FC</h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="resultados.html">Resultados</a>
+                <a href="jugadores.html">Plantilla</a>
+                <a href="estadisticas.html">Estadísticas</a>
+                <a href="historico.html">Histórico</a>
+            </nav>
+        </div>
+        <div class="cabecera-der">
+            <a href="https://restauranteadri.com" aria-label="Restaurante Adri"><img src="logo_adri_restaurante.png" alt="Restaurante Adri" class="logo"></a>
+            <a href="https://synergiafisio.com/#inicio" aria-label="Synergia Fisioterapia"><img src="logo_synergia.png" alt="Synergia Fisioterapia" class="logo-synergia"></a>
+        </div>
+    </header>
+
+    <main class="liga-page">
+        <div class="liga-titulo">
+            <p>Temporada <span id="liga-temporada">Cargando…</span></p>
+            <h2>Jornadas y clasificación</h2>
+        </div>
+        <div id="liga-contenido" class="liga-layout" aria-live="polite">
+            <p class="liga-cargando">Cargando datos de la liga…</p>
+        </div>
+    </main>
+
+    <script src="modeloPrediccion.js"></script>
+    <script src="configTemporadas.js"></script>
+    <script src="temporada.js"></script>
+    <script src="csv.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script src="liga.js?v=20261212-3"></script>
+    <script src="cabecera.js?v=20261212-5"></script>
+</body>
+</html>

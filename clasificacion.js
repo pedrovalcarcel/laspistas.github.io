@@ -131,7 +131,8 @@ fetchCSV(urlPartidosC)
                                 src="${escudoUrl}"
                                 alt="Escudo de ${escapar(eq.equipo)}"
                                 style="width: 35px; height: 35px; object-fit: contain;"
-                                onerror="this.onerror=null; this.src='${escudoFallbackUrl}'; this.style.display='block'"
+                                onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.remove()}"
+                                data-fallback="${escudoFallbackUrl}"
                             >
 
                             <a href="${escapar(enlace)}" class="link-equipo">

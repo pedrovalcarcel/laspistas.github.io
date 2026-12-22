@@ -219,7 +219,7 @@ function llenarClasificacion(partidos, temporada, incluirProgramados = false, pa
                         <td>${i + 1}</td>
                         <td>
                             <div style="display: flex; align-items: center; gap: 8px;">
-                                <img src="${escudoUrl}" alt="Escudo de ${eq.equipo}" style="width: 35px; height: 35px; object-fit: contain;" onerror="this.onerror=null; this.src='${escudoFallbackUrl}'; this.style.display='block'">
+                                <img src="${escudoUrl}" data-fallback="${escudoFallbackUrl}" alt="Escudo de ${eq.equipo}" style="width: 35px; height: 35px; object-fit: contain;" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.remove()}">
                                 <a href="${enlace}" class="link-equipo">${eq.equipo}</a>
                             </div>
                         </td>

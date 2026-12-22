@@ -326,8 +326,10 @@ function renderizarActa(
 
                     <img
                         src="${obtenerEscudoEquipo(partido.local)}"
+                        data-fallback="${obtenerEscudoEquipo(partido.local).replace(/\.png$/, ".jpg")}"
                         class="escudo-equipo-acta-local"
                         alt="Escudo de ${partido.local}"
+                        onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.remove()}"
                     >
 
                     <a
@@ -377,8 +379,10 @@ function renderizarActa(
 
                     <img
                         src="${obtenerEscudoEquipo(partido.visitante)}"
+                        data-fallback="${obtenerEscudoEquipo(partido.visitante).replace(/\.png$/, ".jpg")}"
                         class="escudo-equipo-acta-visitante"
                         alt="Escudo de ${partido.visitante}"
+                        onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.remove()}"
                     >
 
                     <a
