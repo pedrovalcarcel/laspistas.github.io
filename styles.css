@@ -1513,6 +1513,7 @@ COLORES
 .liga-titulo p{margin:0 0 6px;font-weight:700;color:#dce7ff}
 .liga-titulo h2{margin:0;font-size:clamp(1.7rem,3vw,2.4rem)}
 .liga-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(380px,1.1fr);align-items:start;gap:20px}
+.liga-jornadas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:16px}
 .liga-columna,.liga-clasificacion{min-width:0;padding:20px;border-radius:18px;background:#fff;color:#17233f;box-shadow:0 12px 30px rgba(0,0,0,.2)}
 .liga-columna>h3,.liga-clasificacion>h3{margin:0 0 16px;padding-bottom:12px;border-bottom:3px solid #FFD447;color:#143FAF;font-size:1.4rem}
 .liga-lista-jornadas{display:grid;gap:16px}
@@ -1545,6 +1546,7 @@ COLORES
 
 @media(max-width:1100px){
     .liga-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .liga-jornadas{grid-column:1/-1}
     .liga-clasificacion{grid-column:1/-1}
     .liga-tabla-scroll{max-height:none}
 }
@@ -1552,6 +1554,7 @@ COLORES
 @media(max-width:650px){
     .liga-page{width:94%;margin-top:22px}
     .liga-layout{grid-template-columns:1fr;gap:14px}
+    .liga-jornadas{grid-column:auto;grid-template-columns:1fr}
     .liga-clasificacion{grid-column:auto}
     .liga-columna,.liga-clasificacion{padding:15px}
     .liga-partido-equipos{gap:4px}

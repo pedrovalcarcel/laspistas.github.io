@@ -59,22 +59,16 @@
 
     function renderizarJornadas(jornadas, temporada) {
         const grupos = [...jornadas.entries()].sort((a, b) => a[0] - b[0]);
-        if (!grupos.length) return `<section class="liga-columna"><p class="liga-vacio">No hay jornadas.</p></section>`;
+        if (!grupos.length) return `<p class="liga-vacio">No hay jornadas.</p>`;
 
-        return `
-            <section class="liga-columna">
-                <div class="liga-lista-jornadas">
-                    ${grupos.map(([jornada, partidos]) => `
-                        <section class="liga-jornada">
-                            <h4>Jornada ${jornada}</h4>
-                            <div class="liga-partidos">
-                                ${partidos.sort(ordenarPartidosPorFecha).map(partido => renderizarPartido(partido, temporada)).join("")}
-                            </div>
-                        </section>
-                    `).join("")}
+        return grupos.map(([jornada, partidos]) => `
+            <section class="liga-jornada">
+                <h4>Jornada ${jornada}</h4>
+                <div class="liga-partidos">
+                    ${partidos.sort(ordenarPartidosPorFecha).map(partido => renderizarPartido(partido, temporada)).join("")}
                 </div>
             </section>
-        `;
+        `).join("");
     }
 
     function renderizarClasificacion(partidosLiga, temporada) {
@@ -131,11 +125,10 @@
                 jornadas.get(jornada).push(partido);
             });
 
-            const impares = new Map([...jornadas].filter(([jornada]) => jornada % 2 === 1));
-            const pares = new Map([...jornadas].filter(([jornada]) => jornada % 2 === 0));
             contenedor.innerHTML = `
-                ${renderizarJornadas(impares, temporada)}
-                ${renderizarJornadas(pares, temporada)}
+                <div class="liga-jornadas">
+                    ${renderizarJornadas(jornadas, temporada)}
+                </div>
                 ${renderizarClasificacion(partidosLiga, temporada)}
             `;
         } catch (error) {
