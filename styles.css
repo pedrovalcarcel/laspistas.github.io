@@ -1931,6 +1931,31 @@ th{
     .tabla-clasificacion th:nth-child(1),
     .tabla-clasificacion td:nth-child(1){width:31px}
 
+    .tabla-clasificacion .posicion-clasi{
+        text-align:center;
+        vertical-align:middle;
+        white-space:normal;
+    }
+
+    .tabla-clasificacion .puesto-numero{
+        display:block;
+        width:auto;
+        text-align:center;
+    }
+
+    .tabla-clasificacion .mov-col{
+        display:block;
+        width:auto;
+        text-align:center;
+    }
+
+    .tabla-clasificacion .mov{
+        display:inline-block;
+        margin:2px 0 0;
+        font-size:.58rem;
+        line-height:1;
+    }
+
     .tabla-clasificacion th:nth-child(3),
     .tabla-clasificacion td:nth-child(3){width:29px}
 
@@ -4105,9 +4130,22 @@ PÁGINA ESTADÍSTICAS
 ========================================== */
 
 .posicion-clasi{
-
     white-space: nowrap;
+    text-align:center;
+}
 
+.tabla-clasificacion .puesto-numero{
+    display:inline-block;
+    width:2ch;
+    text-align:right;
+    vertical-align:middle;
+}
+
+.tabla-clasificacion .mov-col{
+    display:inline-block;
+    width:4.5ch;
+    text-align:left;
+    vertical-align:middle;
 }
 
 .mov{

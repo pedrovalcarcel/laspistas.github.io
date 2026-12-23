@@ -120,8 +120,8 @@ fetchCSV(urlPartidosC)
             return `
                 <tr>
                     <td class="posicion-clasi">
-                        ${i + 1}
-                        ${movimiento}
+                        <span class="puesto-numero">${i + 1}</span>
+                        <span class="mov-col">${movimiento || "&nbsp;"}</span>
                     </td>
 
                     <td>
