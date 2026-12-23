@@ -144,8 +144,8 @@ fetchCSV(urlPartidosC)
 
                     <td>${eq.pj}</td>
                     <td>${eq.pg}</td>
-                    <td>${eq.pe}</td>
                     <td>${eq.pp}</td>
+                    <td>${eq.pe}</td>
                     <td>${eq.gf}</td>
                     <td>${eq.gc}</td>
                     <td>${eq.ga > 0 ? '+' : ''}${eq.ga}</td>

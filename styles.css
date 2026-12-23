@@ -1909,7 +1909,7 @@ th{
 
 }
 
-/* En móvil, deja visibles la posición, el equipo, PJ, DG y puntos. */
+/* En móvil, deja visibles posición, equipo, PJ, V, D, E, DF y puntos. */
 @media(max-width:600px){
     .bloque-clasificacion{
         min-width:0;
@@ -1919,39 +1919,48 @@ th{
     .tabla-clasificacion{
         width:100%;
         table-layout:fixed;
-        font-size:.74rem;
+        font-size:.68rem;
     }
 
     .tabla-clasificacion th,
     .tabla-clasificacion td{
-        padding:8px 3px;
+        padding:6px 2px;
         text-align:center;
     }
 
     .tabla-clasificacion th:nth-child(1),
-    .tabla-clasificacion td:nth-child(1){width:34px}
+    .tabla-clasificacion td:nth-child(1){width:31px}
 
     .tabla-clasificacion th:nth-child(3),
-    .tabla-clasificacion td:nth-child(3){width:34px}
+    .tabla-clasificacion td:nth-child(3){width:29px}
+
+    .tabla-clasificacion th:nth-child(4),
+    .tabla-clasificacion td:nth-child(4),
+    .tabla-clasificacion th:nth-child(5),
+    .tabla-clasificacion td:nth-child(5),
+    .tabla-clasificacion th:nth-child(6),
+    .tabla-clasificacion td:nth-child(6){width:27px}
 
     .tabla-clasificacion th:nth-child(9),
-    .tabla-clasificacion td:nth-child(9){width:36px}
+    .tabla-clasificacion td:nth-child(9){width:34px}
 
     .tabla-clasificacion th:nth-child(10),
-    .tabla-clasificacion td:nth-child(10){width:40px;font-weight:800}
+    .tabla-clasificacion td:nth-child(10){width:36px;font-weight:800}
 
-    .tabla-clasificacion th:nth-child(n+4):nth-child(-n+8),
-    .tabla-clasificacion td:nth-child(n+4):nth-child(-n+8){display:none}
+    .tabla-clasificacion th:nth-child(7),
+    .tabla-clasificacion td:nth-child(7),
+    .tabla-clasificacion th:nth-child(8),
+    .tabla-clasificacion td:nth-child(8){display:none}
 
     .tabla-clasificacion td:nth-child(2)>div{
         min-width:0;
-        gap:4px!important;
+        gap:3px!important;
     }
 
     .tabla-clasificacion td:nth-child(2) img{
-        width:22px!important;
-        height:22px!important;
-        flex:0 0 22px;
+        width:20px!important;
+        height:20px!important;
+        flex:0 0 20px;
     }
 
     .tabla-clasificacion td:nth-child(2) .link-equipo{
