@@ -1524,13 +1524,17 @@ COLORES
 .liga-partido{padding:13px 11px;border:1px solid #e5eaf4;border-radius:11px;background:#fff}
 .liga-partido-acta{display:block;color:inherit;text-decoration:none}
 .liga-partido-acta:hover .liga-marcador{background:#e8efff;color:#143FAF}
-.liga-partido-equipos{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px}
+.liga-partido-equipos{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:4px;font-size:1rem}
 .liga-equipo{display:flex;align-items:center;gap:8px;min-width:0;color:#1c2b50;font-size:1rem;font-weight:700;line-height:1.2;white-space:normal}
-.liga-partido-equipos>.liga-equipo{white-space:nowrap}
+.liga-partido-equipos>.liga-equipo{white-space:nowrap;font-size:inherit;gap:4px}
+.liga-partido-equipos .liga-nombre-equipo{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.liga-partido-equipos .liga-equipo img{width:clamp(18px,4vw,27px);height:clamp(18px,4vw,27px)}
+.liga-partido-equipos>.liga-equipo:last-child{flex-direction:row-reverse}
+.liga-posicion{color:#64748b;font-size:.75em;font-weight:600;white-space:nowrap}
 .liga-equipo img{width:34px;height:34px;flex:none;object-fit:contain}
 .liga-partido-equipos>.liga-equipo:first-child{justify-content:flex-end;text-align:right}
-.liga-partido-equipos>.liga-equipo:last-child{justify-content:flex-start;text-align:left}
-.liga-marcador{padding:6px 9px;border-radius:8px;background:#143FAF;color:#fff;font-size:.94rem;font-weight:800;white-space:nowrap}
+.liga-partido-equipos>.liga-equipo:last-child{justify-content:flex-end;text-align:left}
+.liga-marcador{padding:.35em .5em;border-radius:8px;background:#143FAF;color:#fff;font-size:.94em;font-weight:800;white-space:nowrap}
 .liga-partido-datos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin-top:9px;color:#64748b;font-size:.84rem}
 .liga-tabla-scroll{max-height:calc(100vh - 230px);overflow:auto}
 .liga-tabla{width:100%;border-collapse:collapse;font-size:.94rem}
@@ -1721,11 +1725,28 @@ RESPONSIVE
 @media(max-width:600px){
 
     .grid-calendario{
-        gap:5px;
+        grid-template-columns:repeat(7,minmax(0,1fr));
+        width:100%;
+        gap:clamp(2px,1vw,5px);
     }
 
     .dia{
+        width:min(100%,42px);
+        height:auto;
+        aspect-ratio:1;
+        min-width:0;
         font-size:.85rem;
+    }
+
+    .calendario-card,
+    .bloque-calendarios,
+    #calendario-actual,
+    #calendario-siguiente{
+        min-width:0;
+    }
+
+    .calendario-card{
+        padding:clamp(8px,3vw,16px);
     }
 
 }
