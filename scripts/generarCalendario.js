@@ -19,7 +19,7 @@ const MI_EQUIPO = "Las Pistas FC";
 
 const DURACION_PARTIDO = 60; // minutos
 
-const URL_WEB = "https://pedrovalcarcel.github.io/laspistas.github.io";
+const URL_WEB = "https://laspistasfc.es";
 
 
 // =======================================================
@@ -95,6 +95,19 @@ function fechaICS(año, mes, dia, hora, minuto) {
 
     return `${año}${dos(mes)}${dos(dia)}T${dos(hora)}${dos(minuto)}00`;
 
+}
+
+function leerHora(hora) {
+    const partes = String(hora || "").trim().match(/^(\d{1,2}):(\d{2})(?::\d{2})?$/);
+    if (!partes) return null;
+    const horas = Number(partes[1]);
+    const minutos = Number(partes[2]);
+    return horas < 24 && minutos < 60 ? { horas, minutos } : null;
+}
+
+function fechaDiaSiguiente(año, mes, dia) {
+    const siguiente = new Date(Date.UTC(año, mes - 1, dia + 1));
+    return `${siguiente.getUTCFullYear()}${dos(siguiente.getUTCMonth() + 1)}${dos(siguiente.getUTCDate())}`;
 }
 
 // =======================================================
@@ -235,23 +248,15 @@ function generarICS(partidos) {
         const [dia, mes, año] =
             partido.fecha.split("/").map(Number);
 
-        const [hora, minuto] =
-            partido.hora.split(":").map(Number);
+        const horaPartido = leerHora(partido.hora);
 
         //------------------------------------------
         // Hora de finalización
         //------------------------------------------
 
-        let finHora = hora;
-        let finMinuto = minuto + DURACION_PARTIDO;
-
-        while (finMinuto >= 60) {
-
-            finHora++;
-
-            finMinuto -= 60;
-
-        }
+        const minutosFin = horaPartido ? horaPartido.horas * 60 + horaPartido.minutos + DURACION_PARTIDO : 0;
+        const finHora = Math.floor(minutosFin / 60) % 24;
+        const finMinuto = minutosFin % 60;
 
         //------------------------------------------
         // UID
@@ -279,7 +284,7 @@ function generarICS(partidos) {
         descripcion += `🏠 Local: ${partido.local}\n`;
         descripcion += `🚌 Visitante: ${partido.visitante}\n`;
         descripcion += `📍 Campo: ${partido.campo || "Por confirmar"}\n`;
-        descripcion += `🕒 Hora: ${partido.hora}\n`;
+        descripcion += `🕒 Hora: ${horaPartido ? partido.hora : "Por confirmar"}\n`;
         descripcion += `👨‍⚖️ Árbitro: ${partido.arbitro || "Por confirmar"}\n`;
 
         descripcion += `\n`;
@@ -304,15 +309,22 @@ function generarICS(partidos) {
 
         ics += `DTSTAMP:${fechaICS(año, mes, dia, 0, 0)}Z\r\n`;
 
-        ics += `DTSTART;TZID=Europe/Madrid:${fechaICS(año, mes, dia, hora, minuto)}\r\n`;
-
-        ics += `DTEND;TZID=Europe/Madrid:${fechaICS(año, mes, dia, finHora, finMinuto)}\r\n`;
+        if (horaPartido) {
+            ics += `DTSTART;TZID=Europe/Madrid:${fechaICS(año, mes, dia, horaPartido.horas, horaPartido.minutos)}\r\n`;
+            const fechaFin = minutosFin >= 1440
+                ? fechaDiaSiguiente(año, mes, dia)
+                : `${año}${dos(mes)}${dos(dia)}`;
+            ics += `DTEND;TZID=Europe/Madrid:${fechaFin}T${dos(finHora)}${dos(finMinuto)}00\r\n`;
+        } else {
+            ics += `DTSTART;VALUE=DATE:${año}${dos(mes)}${dos(dia)}\r\n`;
+            ics += `DTEND;VALUE=DATE:${fechaDiaSiguiente(año, mes, dia)}\r\n`;
+        }
 
         ics += `LOCATION:${escaparICS(partido.campo)}\r\n`;
 
         ics += `DESCRIPTION:${escaparICS(descripcion)}\r\n`;
 
-        ics += "STATUS:CONFIRMED\r\n";
+        ics += horaPartido ? "STATUS:CONFIRMED\r\n" : "STATUS:TENTATIVE\r\n";
 
         ics += "END:VEVENT\r\n";
 
@@ -348,7 +360,7 @@ async function generarArchivoICS(partidos) {
 
     console.log(`📅 Eventos: ${partidos.length}`);
 
-    console.log("📄 Archivo: calendario.ics");
+    console.log("📄 Archivo: laspistasfc_calendario.ics");
 
     console.log("");
 
