@@ -49,7 +49,11 @@ DTSTAMP:20270110T000000Z
 DTSTART;TZID=Europe/Madrid:20270110T090000
 DTEND;TZID=Europe/Madrid:20270110T100000
 LOCATION:Prado 2 Nuevo
+<<<<<<< HEAD
 DESCRIPTION:Jornada 3\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Tinto y Aparte\n📍 Campo: Prado 2 Nuevo\n🕒 Hora: 9:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://laspistasfc.es/partido.html?id=148\n\n🌐 Web oficial\nhttps://laspistasfc.es
+=======
+DESCRIPTION:Jornada 3\n\n🏠 Local: Las Pistas FC\n🚌 Visitante: Tinto y Aparte\n📍 Campo: Prado 2 Nuevo\n🕒 Hora: 9:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=148\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+>>>>>>> 090adc1e4ac63150effb9021c9064ed62af7d09b
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -59,7 +63,11 @@ DTSTAMP:20270124T000000Z
 DTSTART;TZID=Europe/Madrid:20270124T090000
 DTEND;TZID=Europe/Madrid:20270124T100000
 LOCATION:C5
+<<<<<<< HEAD
 DESCRIPTION:Jornada 5\n\n🏠 Local: Altoke FC\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: 9:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://laspistasfc.es/partido.html?id=159\n\n🌐 Web oficial\nhttps://laspistasfc.es
+=======
+DESCRIPTION:Jornada 5\n\n🏠 Local: Altoke FC\n🚌 Visitante: Las Pistas FC\n📍 Campo: C5\n🕒 Hora: 9:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=159\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+>>>>>>> 090adc1e4ac63150effb9021c9064ed62af7d09b
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -69,7 +77,11 @@ DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T220000
 LOCATION:Bolitas 1
+<<<<<<< HEAD
 DESCRIPTION:Jornada 6\n\n🏠 Local: Seven de Eleven\n🚌 Visitante: Las Pistas FC\n📍 Campo: Bolitas 1\n🕒 Hora: 21:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://laspistasfc.es/partido.html?id=165\n\n🌐 Web oficial\nhttps://laspistasfc.es
+=======
+DESCRIPTION:Jornada 6\n\n🏠 Local: Seven de Eleven\n🚌 Visitante: Las Pistas FC\n📍 Campo: Bolitas 1\n🕒 Hora: 21:00\n👨‍⚖️ Árbitro: Por confirmar\n\n📄 Acta\nhttps://pedrovalcarcel.github.io/laspistas.github.io/partido.html?id=165\n\n🌐 Web oficial\nhttps://pedrovalcarcel.github.io/laspistas.github.io
+>>>>>>> 090adc1e4ac63150effb9021c9064ed62af7d09b
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
